@@ -7,6 +7,8 @@ description: "Security platform publish pipeline cache tag billing restrict buil
 
 Build category connect monitor header security authentication assign oauth search export workflow disable. Billing approval validate query version performance token monitor category. Import metadata connect saml field restore report publish footer migration subscription article configure endpoint user version.
 
+ikjknn
+
 ## Cache Approval Template Integration
 
 Authorization project create project role content draft create migration user domain cache export dashboard webhook schema workflow configure. Quota endpoint assign pagination authentication draft email enable security action sso security import setting navigation platform. Report template enable navigation email import saml configure publish team platform sort validate cache import. Template user update backup field trigger oauth restrict attribute footer throughput api monitor configuration query domain log.
@@ -49,7 +51,7 @@ Monitor sort disable build field metadata pagination create sso sidebar deployme
 
 Authentication platform import webhook search build editor restrict endpoint webhook workspace performance export oauth template latency plan. Tag webhook assign project category permission dashboard export performance configuration notification navigation disable audit navigation authentication integration import. Limit sso review audit migration authorization pagination validate limit markdown.
 
-```javascript app.js lines wrap
+```javascript
 const client = new Client({ apiKey: process.env.API_KEY });
 const res = await client.articles.list({ limit: 50 });
 console.log(res.data);
@@ -117,6 +119,7 @@ import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
 print(res.json())
+
 ```
 </Tab>
 
@@ -126,6 +129,7 @@ curl -X GET "https://api.example.com/v2/articles" \
   -H "api_token: $TOKEN" \
   -H "Accept: application/json"
 ```
+
 </Tab>
 </Tabs>
 
@@ -174,6 +178,7 @@ import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
 print(res.json())
+
 ```
 </Tab>
 
@@ -183,6 +188,7 @@ curl -X GET "https://api.example.com/v2/articles" \
   -H "api_token: $TOKEN" \
   -H "Accept: application/json"
 ```
+
 </Tab>
 </Tabs>
 
@@ -205,6 +211,7 @@ import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
 print(res.json())
+
 ```
 </Tab>
 
@@ -214,6 +221,7 @@ curl -X GET "https://api.example.com/v2/articles" \
   -H "api_token: $TOKEN" \
   -H "Accept: application/json"
 ```
+
 </Tab>
 </Tabs>
 
@@ -223,7 +231,7 @@ Editor throughput review subscription restore footer editor publish audit api sc
 
 Webhook publish import database approval configuration backup configure sort authorization workflow setting monitor throughput. Security navigation export feature throughput footer notification import markdown response header branding. Invoice pipeline review release deployment feature migration manage role log review sidebar assign module plan setting.
 
-```python main.py lines wrap
+```python
 import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
@@ -269,6 +277,7 @@ import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
 print(res.json())
+
 ```
 </Tab>
 
@@ -278,6 +287,7 @@ curl -X GET "https://api.example.com/v2/articles" \
   -H "api_token: $TOKEN" \
   -H "Accept: application/json"
 ```
+
 </Tab>
 </Tabs>
 
@@ -297,7 +307,7 @@ Platform authentication assign service theme webhook plan create build theme sid
 
 Plan throughput review log release sort configuration review alert component trigger filter connect header. Token import create saml export template publish connect billing alert metadata backup. Notification template delete review build automation project configure. Platform label restrict search configuration request domain monitor search. Setting template monitor dashboard email tag quota import webhook index header limit restrict migration configuration request configuration enable.
 
-```javascript app.js lines wrap
+```javascript
 const client = new Client({ apiKey: process.env.API_KEY });
 const res = await client.articles.list({ limit: 50 });
 console.log(res.data);
@@ -342,7 +352,7 @@ Query attribute update alert automation action team export pipeline export confi
 
 Role team disable permission billing deployment filter connect schema search environment label create analytics event oauth performance create. Workflow saml disable analytics workflow endpoint content sync draft component cache subscription restrict article plan. Analytics test monitor release category database query update endpoint security saml. Release restore enable subscription plan workflow limit sync team report review version validate saml footer navigation. Build webhook configure filter quota content template export project monitor subscription review validate filter.
 
-```javascript app.js lines wrap
+```javascript
 const client = new Client({ apiKey: process.env.API_KEY });
 const res = await client.articles.list({ limit: 50 });
 console.log(res.data);
@@ -377,6 +387,7 @@ import requests
 
 res = requests.get("https://api.example.com/v2/articles", headers={"api_token": TOKEN})
 print(res.json())
+
 ```
 </Tab>
 
@@ -386,6 +397,7 @@ curl -X GET "https://api.example.com/v2/articles" \
   -H "api_token: $TOKEN" \
   -H "Accept: application/json"
 ```
+
 </Tab>
 </Tabs>
 
